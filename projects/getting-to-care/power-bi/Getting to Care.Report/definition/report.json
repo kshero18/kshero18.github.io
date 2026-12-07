@@ -1,0 +1,36 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.0.0/schema.json",
+  "themeCollection": {
+    "customTheme": {
+      "name": "GettingToCare.json",
+      "type": "RegisteredResources",
+      "reportVersionAtImport": {
+        "visual": "2.7.0",
+        "report": "3.0.0",
+        "page": "2.0.0"
+      }
+    }
+  },
+  "resourcePackages": [
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "GettingToCare.json",
+          "path": "GettingToCare.json",
+          "type": "CustomTheme"
+        },
+        {
+          "name": "service-areas.png",
+          "path": "service-areas.png",
+          "type": "Image"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "exportDataMode": "AllowSummarized",
+    "useEnhancedTooltips": true
+  }
+}

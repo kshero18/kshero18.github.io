@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Getting to Care explores how community transport helps people in regional South Australia access services and medical appointments.">
+  <title>Getting to Care | Shiro</title>
+  <link rel="stylesheet" href="dashboard.css">
+  <script src="dashboard-data.js" defer></script>
+  <script src="dashboard.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the report</a>
+  <header class="masthead">
+    <div class="frame masthead-inner">
+      <div class="brand">Getting to Care</div>
+      <nav aria-label="Dashboard pages">
+        <a href="#impact" aria-current="page">Community impact</a>
+        <a href="#access">Finding a ride</a>
+        <a href="#sources">Sources and story</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="frame" id="main">
+    <section id="impact" aria-labelledby="impact-title" data-page>
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Tailem Bend Community Centre</p>
+          <h1 id="impact-title">Getting to care in<br class="desktop-break"> regional South Australia</h1>
+          <p>How a local charity helps people get to appointments, services and community activities.</p>
+        </div>
+        <div class="year-control">
+          <label for="year">Financial year</label>
+          <select id="year"></select>
+        </div>
+      </header>
+
+      <div class="metrics" aria-label="Reported annual activity" aria-live="polite">
+        <div class="metric"><span>Community transport trips</span><strong id="total-trips"></strong><small>All reported trip purposes</small></div>
+        <div class="metric"><span>People supported</span><strong id="people"></strong><small>Reported clients served</small></div>
+        <div class="metric"><span>Volunteer hours</span><strong id="hours"></strong><small>Community transport program</small></div>
+      </div>
+
+      <div class="charts">
+        <section class="panel" aria-labelledby="trips-title">
+          <h2 id="trips-title">Community transport trips</h2>
+          <p class="subtle">Reported trips each year, including different trip purposes.</p>
+          <div id="trip-chart" class="chart" role="group" aria-label="Choose a reporting year by community transport trips"></div>
+        </section>
+        <section class="panel" aria-labelledby="medical-title">
+          <h2 id="medical-title">Medical Bus trips</h2>
+          <p class="subtle">Counts from the dedicated medical appointment service.</p>
+          <div id="medical-chart" class="chart" role="group" aria-label="Choose a reporting year by Medical Bus trip count"></div>
+        </section>
+      </div>
+
+      <aside class="finding" aria-labelledby="finding-title">
+        <div class="finding-mark" aria-hidden="true"></div>
+        <div>
+          <h2 id="finding-title">How to read <span id="finding-year"></span></h2>
+          <p id="year-note"></p>
+          <a id="selected-report" href="https://www.tbcc.org.au/about/annual-reports/">View the annual report</a>
+        </div>
+      </aside>
+
+      <section class="panel table-panel" aria-labelledby="table-title">
+        <h2 id="table-title">Annual figures and sources</h2>
+        <div class="table-scroll" role="region" aria-labelledby="table-title" tabindex="0">
+          <table>
+            <thead><tr><th scope="col">Financial year</th><th scope="col">All trips</th><th scope="col">Medical Bus trips</th><th scope="col">Clients</th><th scope="col">Volunteer hours</th><th scope="col">Source</th></tr></thead>
+            <tbody id="year-rows"></tbody>
+          </table>
+        </div>
+        <p class="subtle">A dash marks an unavailable figure. The Medical Bus counts shown are part of the reported program totals.</p>
+      </section>
+    </section>
+
+    <section id="access" aria-labelledby="access-title" data-page hidden>
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Medical Bus</p>
+          <h1 id="access-title">Where to find a ride</h1>
+          <p>Explore the six council areas listed by Tailem Bend Community Centre and check the provider’s booking information.</p>
+        </div>
+      </header>
+      <div class="access-layout">
+        <section class="panel map-panel" aria-labelledby="map-title">
+          <div class="map-heading">
+            <h2 id="map-title">Medical Bus service areas</h2>
+            <p class="subtle">Choose a council area to highlight it on the map.</p>
+          </div>
+          <canvas id="coverage-map" aria-hidden="true"></canvas>
+          <p class="legend"><span aria-hidden="true"></span> Listed council area</p>
+          <p class="caption">Approximate 2025 council boundaries from the Australian Bureau of Statistics. Check your pickup and eligibility with the provider.</p>
+        </section>
+        <div class="access-right">
+          <section class="panel" aria-labelledby="area-title">
+            <h2 id="area-title">Council areas</h2>
+            <div id="area-controls" class="area-controls" role="group" aria-label="Select a listed council area"></div>
+            <p class="subtle" id="area-status" aria-live="polite"></p>
+          </section>
+          <section class="panel booking" aria-labelledby="booking-title">
+            <h2 id="booking-title">Booking information</h2>
+            <dl>
+              <dt>Route</dt><dd id="route"></dd>
+              <dt>Operating days</dt><dd id="hours-listed"></dd>
+              <dt>Accessibility</dt><dd id="accessibility"></dd>
+              <dt>Advance notice</dt><dd id="notice"></dd>
+            </dl>
+            <p><a id="provider-phone"></a></p>
+            <a id="service-link" class="primary-link">Check official booking details</a>
+            <p class="caption" id="service-checked"></p>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section id="sources" aria-labelledby="sources-title" data-page hidden>
+      <header class="hero">
+        <div><h1 id="sources-title">Sources and story</h1><p>Why I chose this project and how I used the data.</p></div>
+      </header>
+      <div class="story-layout">
+        <section class="panel prose" aria-labelledby="why-title">
+          <h2 id="why-title">Why I built this</h2>
+          <p>Volunteering on the SAcommunity website rebuild got me thinking about what people need from a service listing to actually use it. I wanted to explore a healthcare example in regional South Australia. If someone can’t drive to an appointment, how do they find out which transport service might help?</p>
+          <p>At an Infoxchange webinar on the not-for-profit sector, I came away with a question I could apply here. <em>Good enough to answer what?</em> Annual totals tell me how much transport a charity delivered. To help someone find a ride, I need the service areas and booking information.</p>
+          <p class="byline">Shiro Kalale Shrinivas Ksheeraja</p>
+        </section>
+        <section class="panel prose" aria-labelledby="methods-title">
+          <h2 id="methods-title">Data and definitions</h2>
+          <ul class="sources-list">
+            <li>Reported community transport activity for 2019–20 to 2025–26. Counts and source pages come from the centre’s <a href="https://www.tbcc.org.au/about/annual-reports/">annual reports</a>.</li>
+            <li>The provider’s public service-area and booking information comes from the <a href="https://www.tbcc.org.au/ctsa-rmc/medical-transport/">Medical Bus page</a>.</li>
+            <li>The map uses generalised Local Government Area boundaries, 2025, from the <a href="https://geo.abs.gov.au/arcgis/rest/services/ASGS2025/LGA/FeatureServer/1">Australian Bureau of Statistics</a>. <a href="https://www.abs.gov.au/website-privacy-copyright-and-disclaimer">CC BY 4.0 attribution</a>.</li>
+          </ul>
+          <p>Each annual row is one financial year for the centre’s transport program. The figures describe service delivery. Trip records can cover medical appointments and other needs, and a person can take more than one trip. The 2025–26 expansion changed the service area.</p>
+        </section>
+      </div>
+    </section>
+    <noscript><p class="finding">Enable JavaScript to explore the charts and service areas. The public reports are available from <a href="https://www.tbcc.org.au/about/annual-reports/">Tailem Bend Community Centre</a>.</p></noscript>
+  </main>
+  <footer class="frame footer">
+    <span>Independent portfolio project by Shiro</span>
+    <a href="#sources">Data sources and methods</a>
+  </footer>
+</body>
+</html>

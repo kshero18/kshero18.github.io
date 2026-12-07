@@ -1,0 +1,192 @@
+{
+  "name": "Model",
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "en-AU",
+    "sourceQueryCulture": "en-AU",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "dataAccessOptions": {
+      "returnErrorValuesAsNull": true
+    },
+    "tables": [
+      {
+        "name": "Annual transport",
+        "columns": [
+          {
+            "name": "Financial year",
+            "dataType": "string",
+            "sourceColumn": "Financial year",
+            "summarizeBy": "none",
+            "sortByColumn": "Year ending"
+          },
+          {
+            "name": "Year ending",
+            "dataType": "int64",
+            "sourceColumn": "Year ending",
+            "summarizeBy": "none",
+            "formatString": "#,0",
+            "isHidden": true
+          },
+          {
+            "name": "Program name",
+            "dataType": "string",
+            "sourceColumn": "Program name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Community trips",
+            "dataType": "int64",
+            "sourceColumn": "Community trips",
+            "summarizeBy": "none",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Medical Bus trips",
+            "dataType": "int64",
+            "sourceColumn": "Medical Bus trips",
+            "summarizeBy": "none",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Clients",
+            "dataType": "int64",
+            "sourceColumn": "Clients",
+            "summarizeBy": "none",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Volunteer hours",
+            "dataType": "int64",
+            "sourceColumn": "Volunteer hours",
+            "summarizeBy": "none",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Annual report URL",
+            "dataType": "string",
+            "sourceColumn": "Annual report URL",
+            "summarizeBy": "none",
+            "dataCategory": "WebUrl"
+          },
+          {
+            "name": "PDF pages",
+            "dataType": "string",
+            "sourceColumn": "PDF pages",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Reporting note",
+            "dataType": "string",
+            "sourceColumn": "Reporting note",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Community transport trips",
+            "expression": "SUM('Annual transport'[Community trips])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Medical Bus trip count",
+            "expression": "SUM('Annual transport'[Medical Bus trips])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Latest trips",
+            "expression": "VAR LastYear = MAXX(ALL('Annual transport'), 'Annual transport'[Year ending])\nRETURN CALCULATE(SUM('Annual transport'[Community trips]), REMOVEFILTERS('Annual transport'), 'Annual transport'[Year ending] = LastYear)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Latest clients",
+            "expression": "VAR LastYear = MAXX(ALL('Annual transport'), 'Annual transport'[Year ending])\nRETURN CALCULATE(SUM('Annual transport'[Clients]), REMOVEFILTERS('Annual transport'), 'Annual transport'[Year ending] = LastYear)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Latest volunteer hours",
+            "expression": "VAR LastYear = MAXX(ALL('Annual transport'), 'Annual transport'[Year ending])\nRETURN CALCULATE(SUM('Annual transport'[Volunteer hours]), REMOVEFILTERS('Annual transport'), 'Annual transport'[Year ending] = LastYear)",
+            "formatString": "#,0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Annual transport",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = #table(type table [#\"Financial year\" = text, #\"Year ending\" = nullable number, #\"Program name\" = text, #\"Community trips\" = nullable number, #\"Medical Bus trips\" = nullable number, #\"Clients\" = nullable number, #\"Volunteer hours\" = nullable number, #\"Annual report URL\" = text, #\"PDF pages\" = text, #\"Reporting note\" = text], {",
+                "        {\"2019–20\", 2020, \"Murray Mallee Community Passenger Network\", 1631, 997, null, null, \"https://www.tbcc.org.au/wp-content/uploads/2020/11/TBCC-Annual-Report-2019-20-V4-FINAL-26.08.2020-compressed.pdf\", \"9\", \"Trips are reported as service outputs. Medical Bus activity fell during COVID-19.\"},",
+                "        {\"2020–21\", 2021, \"Murray Mallee Community Passenger Network\", 1885, 1045, null, null, \"https://www.tbcc.org.au/wp-content/uploads/2021/09/TBCC-Annual-Report-2020-21-DRAFT-FINAL-with-Financials-compressed_compressed-2.pdf\", \"11\", \"Trips are reported as service outputs.\"},",
+                "        {\"2021–22\", 2022, \"Murray Mallee Community Passenger Network\", 1665, 809, 290, 2121, \"https://www.tbcc.org.au/wp-content/uploads/2022/09/Annual-Report-TBCC-2021-22_compressed.pdf\", \"6 and 18\", \"Trips are reported as service outputs. The report notes continued COVID-19 disruption and a wider Medical Bus catchment.\"},",
+                "        {\"2022–23\", 2023, \"Murray Mallee Community Passenger Network\", 1844, 953, 340, 2329, \"https://www.tbcc.org.au/wp-content/uploads/2023/09/Copy-of-Annual-Report-2022-2023-TBCC-Amendments-compressed.pdf\", \"4 and 16\", \"The program section reports trip figures as outputs.\"},",
+                "        {\"2023–24\", 2024, \"Murray Mallee Community Passenger Network\", 2294, 852, 349, 3179, \"https://www.tbcc.org.au/wp-content/uploads/2024/09/Annual-Report-2023-2024_compressed.pdf\", \"4 and 16\", \"Trip figures are one-way. Medical Bus trips are included in the program total.\"},",
+                "        {\"2024–25\", 2025, \"Murray Mallee Community Passenger Network\", 2537, null, 379, 2896, \"https://www.tbcc.org.au/wp-content/uploads/2025/09/Annual-Report-2024-2025-Web-Version-Compressed-v1.pdf\", \"4 and 16\", \"The program total is one-way. A separate Medical Bus trip count is unavailable in the selected source pages.\"},",
+                "        {\"2025–26\", 2026, \"Community Transport South Australia - River Mallee Coast\", 3388, null, 479, 3648, \"https://www.tbcc.org.au/wp-content/uploads/2026/08/Annual-Report-2025-2026.pdf\", \"13\", \"The program expanded into the Riverland and Limestone Coast. The one-way total covers medical and other trips. A separate Medical Bus count is unavailable on the source page.\"}",
+                "    }),",
+                "    Typed = Table.TransformColumnTypes(Source, {{\"Year ending\", Int64.Type}, {\"Community trips\", Int64.Type}, {\"Medical Bus trips\", Int64.Type}, {\"Clients\", Int64.Type}, {\"Volunteer hours\", Int64.Type}})",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Medical Bus areas",
+        "columns": [
+          {
+            "name": "Council area",
+            "dataType": "string",
+            "sourceColumn": "Council area",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ABS LGA code",
+            "dataType": "string",
+            "sourceColumn": "ABS LGA code",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Provider information URL",
+            "dataType": "string",
+            "sourceColumn": "Provider information URL",
+            "summarizeBy": "none",
+            "dataCategory": "WebUrl"
+          }
+        ],
+        "measures": [],
+        "partitions": [
+          {
+            "name": "Medical Bus areas",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = #table(type table [#\"Council area\" = text, #\"ABS LGA code\" = text, #\"Provider information URL\" = text], {",
+                "        {\"Coorong\", \"47800\", \"https://www.tbcc.org.au/ctsa-rmc/medical-transport/\"},",
+                "        {\"Karoonda East Murray\", \"43080\", \"https://www.tbcc.org.au/ctsa-rmc/medical-transport/\"},",
+                "        {\"Mid Murray\", \"44210\", \"https://www.tbcc.org.au/ctsa-rmc/medical-transport/\"},",
+                "        {\"Rural City of Murray Bridge\", \"45040\", \"https://www.tbcc.org.au/ctsa-rmc/medical-transport/\"},",
+                "        {\"Southern Mallee\", \"47290\", \"https://www.tbcc.org.au/ctsa-rmc/medical-transport/\"},",
+                "        {\"Tatiara\", \"47630\", \"https://www.tbcc.org.au/ctsa-rmc/medical-transport/\"}",
+                "    }),",
+                "    Typed = Table.TransformColumnTypes(Source, {})",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"Annual transport\", \"Medical Bus areas\"]"
+      }
+    ]
+  }
+}

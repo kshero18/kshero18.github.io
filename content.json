@@ -32,6 +32,70 @@
   },
   "projects": [
     {
+      "slug": "getting-to-care",
+      "title": "Getting to Care in Regional South Australia",
+      "type": "Healthcare access dashboard",
+      "categories": [
+        "dashboards"
+      ],
+      "summary": "A seven-year dashboard showing how Tailem Bend Community Centre supports regional South Australians through community transport, with a map of its Medical Bus service areas.",
+      "skills": [
+        "Power BI",
+        "Public data analysis",
+        "Geospatial visualisation",
+        "Python"
+      ],
+      "visual": {
+        "kind": "image",
+        "image": "getting-to-care.webp",
+        "alt": "Getting to Care dashboard with annual community transport metrics and Medical Bus trip trends",
+        "width": 1160,
+        "height": 700
+      },
+      "metrics": [
+        [
+          "3,388",
+          "One-way community transport trips in 2025–26"
+        ],
+        [
+          "479",
+          "Clients served in 2025–26"
+        ],
+        [
+          "3,648",
+          "Transport volunteer hours in 2025–26"
+        ]
+      ],
+      "sections": [
+        [
+          "Why I chose this project",
+          "Volunteering on the SAcommunity website rebuild made me think about what people need from a service listing to actually use it. I wanted to look at a healthcare example. If someone in a regional town needs a ride to a medical appointment, how can they find a service that might help?"
+        ],
+        [
+          "How the dashboard answers it",
+          "My takeaway from an Infoxchange webinar was to ask what question the data is good enough to answer. The annual reports show how much transport the charity delivered. The Medical Bus service information answers a different question, so I mapped the six listed council areas and linked to the provider’s booking page."
+        ],
+        [
+          "What the public data shows",
+          "Tailem Bend Community Centre reported 3,388 one-way trips in 2025–26, including medical and other journeys. That was 851 more reported trips than the previous year, during an expansion into the Riverland and Limestone Coast. The dashboard keeps unavailable Medical Bus counts blank and links every annual figure to the relevant report."
+        ]
+      ],
+      "links": [
+        [
+          "Open dashboard",
+          "docs/index.html"
+        ],
+        [
+          "Download Power BI project and data",
+          "getting-to-care.zip"
+        ],
+        [
+          "View project files on GitHub",
+          "https://github.com/kshero18/kshero18.github.io/tree/main/projects/getting-to-care"
+        ]
+      ]
+    },
+    {
       "slug": "graduate-labour-market",
       "title": "Australian Graduate Labour Market Analysis",
       "type": "Labour market dashboard",

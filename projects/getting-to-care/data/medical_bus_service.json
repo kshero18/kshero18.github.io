@@ -1,0 +1,11 @@
+{
+  "provider": "Tailem Bend Community Centre",
+  "service": "Medical Bus",
+  "route": "Keith to Adelaide",
+  "hours": "Weekdays, excluding public holidays",
+  "accessibility": "The provider lists wheelchair-accessible coaches.",
+  "notice": "The provider asks for at least three business days' notice.",
+  "phone": "08 8572 3513",
+  "source": "https://www.tbcc.org.au/ctsa-rmc/medical-transport/",
+  "checked": "2026-12-08"
+}
