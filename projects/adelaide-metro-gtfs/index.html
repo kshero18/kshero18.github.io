@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5ee">
+  <meta name="description" content="A Flask pipeline and Power BI map for Adelaide Metro vehicle positions, with feed status and a local demo.">
+  <meta property="og:title" content="Adelaide Metro GTFS Realtime Dashboard | Shiro">
+  <meta property="og:description" content="A Flask pipeline and Power BI map for Adelaide Metro vehicle positions, with feed status and a local demo.">
+  <meta property="og:type" content="website">
+  <title>Adelaide Metro GTFS Realtime Dashboard | Shiro</title>
+  <link rel="icon" href="../../assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="../../assets/site.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="../../index.html" aria-label="Shiro — portfolio home">
+        <span class="monogram" aria-hidden="true">SK</span>
+        <span>Shiro<span class="brand-subtitle">Portfolio</span></span>
+      </a>
+      <nav aria-label="Main">
+        <a href="../../index.html#projects">Projects</a>
+        <a href="../../index.html#about">About</a>
+        <a class="nav-github" href="https://github.com/kshero18">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+    <article class="shell detail">
+      <a class="back-link" href="../../index.html#projects"><span aria-hidden="true">←</span> All projects</a>
+      <header class="detail-header">
+        <p class="label">Geospatial dashboard</p>
+        <h1>Adelaide Metro GTFS Realtime Dashboard</h1>
+        <p class="detail-summary">A Flask pipeline and Power BI map for Adelaide Metro vehicle positions, with feed status and a local demo.</p>
+        <ul class="skills" aria-label="Skills used"><li>Python</li><li>Flask</li><li>GTFS Realtime</li><li>Power BI</li></ul>
+        <div class="detail-links" aria-label="Project resources"><a class="button" href="https://github.com/kshero18/Real-Time-Public-Transport-Data-Analytics-Dashboard-Adelaide-Metro-/blob/7094bc2a022241014c2d0fa2087412b9fa14ef49/map%20visual.pbit">Power BI template <span aria-hidden="true">↗</span></a>
+<a class="secondary-button" href="https://github.com/kshero18/Real-Time-Public-Transport-Data-Analytics-Dashboard-Adelaide-Metro-/tree/7094bc2a022241014c2d0fa2087412b9fa14ef49">Setup and data dictionary <span aria-hidden="true">↗</span></a>
+<a class="secondary-button" href="https://www.adelaidemetro.com.au/developer-info">Adelaide Metro developer information <span aria-hidden="true">↗</span></a></div>
+      </header>
+      <div class="visual visual-image visual-metro-map"><img src="../../assets/images/metro-map.webp" alt="Original Power BI map export with public transport vehicle positions across Adelaide" width="1440" height="833" loading="eager" decoding="async"></div>
+      
+      <div class="detail-body"><section><h2>The pipeline</h2><p>I joined two GTFS Realtime feeds from Adelaide Metro, one for trip updates and one for vehicle positions. Flask serves the result as JSON, then Power Query prepares the current snapshot for the Power BI map.</p></section>
+<section><h2>Reading the data</h2><p>Each row is a stop update, which means a single trip can appear on several rows. A zero delay means the feed reported an on-time update. A blank means there was no delay value in the feed. The map uses rows with coordinates.</p></section>
+<section><h2>Running the demo</h2><p>The local API reports the source and last refresh status. The offline demo gives a reproducible starting point for testing Power BI’s connection. The live mode uses the public Adelaide Metro feed.</p></section>
+      </div>
+      
+      <nav class="next-project" aria-label="Next project">
+        <a href="../../projects/hospital-readmissions-quality/index.html">
+          <span class="label">Next project</span>
+          <strong>Hospital Readmissions Data Quality</strong>
+          <span class="next-arrow" aria-hidden="true">→</span>
+        </a>
+      </nav>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div><strong>Shiro</strong><p>Ksheeraja K S · Adelaide, South Australia</p></div>
+      <div class="footer-links">
+        <a class="" href="https://www.linkedin.com/in/ksheerajashrinivas/">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a class="" href="https://github.com/kshero18">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

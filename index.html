@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5ee">
+  <meta name="description" content="I’m Shiro, a data analyst in Adelaide. I build dashboards, investigate data quality issues and test AI prototypes.">
+  <meta property="og:title" content="Shiro | Data analytics and applied AI">
+  <meta property="og:description" content="I’m Shiro, a data analyst in Adelaide. I build dashboards, investigate data quality issues and test AI prototypes.">
+  <meta property="og:type" content="website">
+  <title>Shiro | Data analytics and applied AI</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="Shiro — portfolio home">
+        <span class="monogram" aria-hidden="true">SK</span>
+        <span>Shiro<span class="brand-subtitle">Portfolio</span></span>
+      </a>
+      <nav aria-label="Main">
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#about">About</a>
+        <a class="nav-github" href="https://github.com/kshero18">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+    <section class="shell hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="label location"><span aria-hidden="true"></span>Adelaide, South Australia</p>
+        <h1 id="hero-title">Data analytics <span>&amp; applied AI.</span></h1>
+        <p class="intro">I’m Shiro, a data analyst in Adelaide. I build dashboards, investigate data quality issues and test AI prototypes.</p>
+        <div class="hero-links">
+          <a class="button" href="#projects">Explore projects <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="https://www.linkedin.com/in/ksheerajashrinivas/">LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <a class="feature" href="projects/graduate-labour-market/index.html">
+        <p class="label">Featured dashboard</p>
+        <h2>Australian graduate labour market</h2>
+        <div class="feature-image"><img src="assets/images/labour-overview.webp" alt="Power BI charts comparing unemployment, participation and employment ratios in South Australia and nationally" width="1500" height="661" loading="eager" decoding="async"></div>
+        <span class="feature-cta">Read the case study <span aria-hidden="true">↗</span></span>
+      </a>
+    </section>
+    <section class="shell projects-section" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <h2 id="projects-title">Projects</h2>
+        <div class="filters" role="group" aria-label="Filter projects" data-filters hidden>
+          <button type="button" data-filter="all" aria-pressed="true">All projects</button>
+<button type="button" data-filter="dashboards" aria-pressed="false">Dashboards</button>
+<button type="button" data-filter="data-quality" aria-pressed="false">Data quality</button>
+<button type="button" data-filter="applied-ai" aria-pressed="false">Applied AI</button>
+        </div>
+      </div>
+      <p class="sr-only" role="status" data-count></p>
+      <div class="project-grid">
+    <article class="project-card" data-project data-categories="dashboards">
+      <div class="visual visual-image visual-graduate-outcomes"><img src="assets/images/graduate-outcomes.webp" alt="Power BI charts for full-time employment by study area and occupation changes across Adelaide" width="1500" height="662" loading="eager" decoding="async"></div>
+      <div class="card-copy">
+        <p class="label">Labour market dashboard</p>
+        <h3><a href="projects/graduate-labour-market/index.html">Australian Graduate Labour Market Analysis</a></h3>
+        <p class="card-summary">A three-page Power BI case study on graduate employment, Adelaide occupations and South Australian industry demand.</p>
+        <ul class="skills" aria-label="Skills used"><li>Power BI</li><li>DAX</li><li>Python</li></ul>
+      </div>
+    </article>
+
+    <article class="project-card" data-project data-categories="dashboards data-quality">
+      <div class="visual visual-image visual-calhn-comparison"><img src="assets/images/calhn-comparison.webp" alt="Audit summary table comparing public complaint counts for CALHN categories with values in both financial years" width="1333" height="1200" loading="eager" decoding="async"></div>
+      <div class="card-copy">
+        <p class="label">Healthcare reporting</p>
+        <h3><a href="projects/calhn-complaints/index.html">CALHN Public Complaints Data Quality</a></h3>
+        <p class="card-summary">A two-year audit of public complaints and feedback data, with a Power BI report that shows which counts can be compared.</p>
+        <ul class="skills" aria-label="Skills used"><li>Python</li><li>Power BI</li><li>Source reconciliation</li></ul>
+      </div>
+    </article>
+
+    <article class="project-card" data-project data-categories="applied-ai">
+      <div class="visual visual-flow theme-moss"><p>Policy retrieval</p><ol class="flow-list"><li>Public PDF documents</li><li>Passage retrieval</li><li>Cited excerpts</li></ol></div>
+      <div class="card-copy">
+        <p class="label">Retrieval-augmented generation</p>
+        <h3><a href="projects/sa-health-policy-assistant/index.html">SA Health Policy Knowledge Assistant</a></h3>
+        <p class="card-summary">A local search assistant for public privacy and governance policies, with PDF page references and an excerpts-only mode.</p>
+        <ul class="skills" aria-label="Skills used"><li>Python</li><li>FAISS</li><li>Streamlit</li></ul>
+      </div>
+    </article>
+
+    <article class="project-card" data-project data-categories="dashboards data-quality">
+      <div class="visual visual-bars theme-sand"><p>Records flagged for attrition</p><div class="bar-chart">
+            <div class="bar-row">
+              <span>Sales</span><strong>20.63%</strong>
+              <div class="bar-track" aria-hidden="true"><i style="--fill: 82.5%"></i></div>
+            </div>
+            <div class="bar-row">
+              <span>HR</span><strong>19.05%</strong>
+              <div class="bar-track" aria-hidden="true"><i style="--fill: 76.2%"></i></div>
+            </div>
+            <div class="bar-row">
+              <span>Research &amp; development</span><strong>13.84%</strong>
+              <div class="bar-track" aria-hidden="true"><i style="--fill: 55.4%"></i></div>
+            </div></div></div>
+      <div class="card-copy">
+        <p class="label">Workforce dashboard</p>
+        <h3><a href="projects/hr-workforce-attrition/index.html">HR Workforce and Attrition Dashboard</a></h3>
+        <p class="card-summary">An Excel reporting pack with correctly aggregated attrition measures and the counts behind them.</p>
+        <ul class="skills" aria-label="Skills used"><li>Excel</li><li>Power Query</li><li>KPI design</li></ul>
+      </div>
+    </article>
+
+    <article class="project-card" data-project data-categories="dashboards">
+      <div class="visual visual-image visual-metro-map"><img src="assets/images/metro-map.webp" alt="Original Power BI map export with public transport vehicle positions across Adelaide" width="1440" height="833" loading="lazy" decoding="async"></div>
+      <div class="card-copy">
+        <p class="label">Geospatial dashboard</p>
+        <h3><a href="projects/adelaide-metro-gtfs/index.html">Adelaide Metro GTFS Realtime Dashboard</a></h3>
+        <p class="card-summary">A Flask pipeline and Power BI map for Adelaide Metro vehicle positions, with feed status and a local demo.</p>
+        <ul class="skills" aria-label="Skills used"><li>Python</li><li>Flask</li><li>GTFS Realtime</li></ul>
+      </div>
+    </article>
+
+    <article class="project-card" data-project data-categories="dashboards data-quality">
+      <div class="visual visual-bars theme-sage"><p>Records marked unknown</p><div class="bar-chart">
+            <div class="bar-row">
+              <span>Medical specialty</span><strong>49.2%</strong>
+              <div class="bar-track" aria-hidden="true"><i style="--fill: 82.0%"></i></div>
+            </div>
+            <div class="bar-row">
+              <span>Payer code</span><strong>40.0%</strong>
+              <div class="bar-track" aria-hidden="true"><i style="--fill: 66.7%"></i></div>
+            </div></div></div>
+      <div class="card-copy">
+        <p class="label">Data quality dashboard</p>
+        <h3><a href="projects/hospital-readmissions-quality/index.html">Hospital Readmissions Data Quality</a></h3>
+        <p class="card-summary">A data profiling review that found encoded unknowns in a 25,000-record dataset with zero literal nulls.</p>
+        <ul class="skills" aria-label="Skills used"><li>Python</li><li>pandas</li><li>Data profiling</li></ul>
+      </div>
+    </article>
+
+    <article class="project-card" data-project data-categories="applied-ai">
+      <div class="visual visual-flow theme-clay"><p>Policy evaluation</p><ol class="flow-list"><li>Shared call arrivals</li><li>Two routing policies</li><li>Waits, coverage, overtime</li></ol></div>
+      <div class="card-copy">
+        <p class="label">Simulation and reinforcement learning</p>
+        <h3><a href="projects/call-centre-optimisation/index.html">Optimising Call Centre Operations</a></h3>
+        <p class="card-summary">A capstone on call routing, customer waits and agent overtime, with an evaluator for comparing runs on shared arrivals.</p>
+        <ul class="skills" aria-label="Skills used"><li>Python</li><li>SimPy</li><li>Gymnasium</li></ul>
+      </div>
+    </article>
+
+    <article class="project-card" data-project data-categories="applied-ai">
+      <div class="visual visual-flow theme-lilac"><p>Severity evaluation</p><ol class="flow-list"><li>MRI slices and labels</li><li>CNN experiments</li><li>Study-level holdout checks</li></ol></div>
+      <div class="card-copy">
+        <p class="label">Computer vision</p>
+        <h3><a href="projects/lumbar-spine-mri/index.html">Explainable AI for Lumbar Spine MRI</a></h3>
+        <p class="card-summary">An academic MRI classification study with visual explanations and evaluation checks at the study level.</p>
+        <ul class="skills" aria-label="Skills used"><li>Python</li><li>TensorFlow</li><li>DICOM</li></ul>
+      </div>
+    </article>
+
+    <article class="project-card" data-project data-categories="applied-ai">
+      <div class="visual visual-flow theme-ember"><p>False-positive test</p><ol class="flow-list"><li>Warm-coloured object</li><li>HSV mask</li><li>Flagged for review</li></ol></div>
+      <div class="card-copy">
+        <p class="label">Computer vision prototype</p>
+        <h3><a href="projects/fire-detection-prototype/index.html">Fire Detection with Image Processing</a></h3>
+        <p class="card-summary">A Raspberry Pi and OpenCV prototype with a reproducible example of a false positive from a colour-based rule.</p>
+        <ul class="skills" aria-label="Skills used"><li>Python</li><li>OpenCV</li><li>Raspberry Pi</li></ul>
+      </div>
+    </article>
+
+    <article class="project-card" data-project data-categories="">
+      <div class="visual visual-flow theme-sand"><p>Prototype workflow</p><ol class="flow-list"><li>QR-coded prescription</li><li>Product lookup</li><li>Dispensing prototype</li></ol></div>
+      <div class="card-copy">
+        <p class="label">Earlier engineering project</p>
+        <h3><a href="projects/vend-med/index.html">Vend-Med Care for All</a></h3>
+        <p class="card-summary">An undergraduate team prototype for a medicine vending machine that reads a QR-coded prescription.</p>
+        <ul class="skills" aria-label="Skills used"><li>C++</li><li>PHP</li><li>IoT prototyping</li></ul>
+      </div>
+    </article>
+      </div>
+    </section>
+    <section class="shell about-section" id="about" aria-labelledby="about-title">
+      <div>
+        <p class="label">Ksheeraja K S</p>
+        <h2 id="about-title">About Shiro</h2>
+        <p>I came to data science through computer science and technical customer support at AWS. I’ve since worked on computer vision at the Australian Institute for Machine Learning and volunteered on the SAcommunity website rebuild.</p>
+      </div>
+      <div>
+        <h3>Education</h3>
+        <ul class="education-list"><li><strong>Master of Data Science</strong><span>University of Adelaide · 2025</span></li>
+<li><strong>Bachelor of Engineering, Computer Science</strong><span>RajaRajeswari College of Engineering · 2020</span></li></ul>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div><strong>Shiro</strong><p>Ksheeraja K S · Adelaide, South Australia</p></div>
+      <div class="footer-links">
+        <a class="" href="https://www.linkedin.com/in/ksheerajashrinivas/">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a class="" href="https://github.com/kshero18">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

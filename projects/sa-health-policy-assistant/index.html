@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5ee">
+  <meta name="description" content="A local search assistant for public privacy and governance policies, with PDF page references and an excerpts-only mode.">
+  <meta property="og:title" content="SA Health Policy Knowledge Assistant | Shiro">
+  <meta property="og:description" content="A local search assistant for public privacy and governance policies, with PDF page references and an excerpts-only mode.">
+  <meta property="og:type" content="website">
+  <title>SA Health Policy Knowledge Assistant | Shiro</title>
+  <link rel="icon" href="../../assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="../../assets/site.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="../../index.html" aria-label="Shiro — portfolio home">
+        <span class="monogram" aria-hidden="true">SK</span>
+        <span>Shiro<span class="brand-subtitle">Portfolio</span></span>
+      </a>
+      <nav aria-label="Main">
+        <a href="../../index.html#projects">Projects</a>
+        <a href="../../index.html#about">About</a>
+        <a class="nav-github" href="https://github.com/kshero18">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+    <article class="shell detail">
+      <a class="back-link" href="../../index.html#projects"><span aria-hidden="true">←</span> All projects</a>
+      <header class="detail-header">
+        <p class="label">Retrieval-augmented generation</p>
+        <h1>SA Health Policy Knowledge Assistant</h1>
+        <p class="detail-summary">A local search assistant for public privacy and governance policies, with PDF page references and an excerpts-only mode.</p>
+        <ul class="skills" aria-label="Skills used"><li>Python</li><li>FAISS</li><li>Streamlit</li><li>Local LLMs</li></ul>
+        <div class="detail-links" aria-label="Project resources"><a class="button" href="https://github.com/kshero18/sa-health-policy-knowledge-assistant/tree/1b6750772104ac7779952ab7c06c6984d3fe24a0">Project files and local setup <span aria-hidden="true">↗</span></a>
+<a class="secondary-button" href="https://github.com/kshero18/sa-health-policy-knowledge-assistant/blob/1b6750772104ac7779952ab7c06c6984d3fe24a0/tests/eval_questions.csv">Evaluation questions <span aria-hidden="true">↗</span></a></div>
+      </header>
+      <div class="visual visual-flow theme-moss"><p>Policy retrieval</p><ol class="flow-list"><li>Public PDF documents</li><li>Passage retrieval</li><li>Cited excerpts</li></ol></div>
+      
+      <div class="detail-body"><section><h2>From PDFs to excerpts</h2><p>I built a local retrieval-augmented generation prototype for public SA Health privacy and governance policies. Processing keeps each passage’s source file and page number. SentenceTransformers and FAISS retrieve candidate passages.</p></section>
+<section><h2>Checking the answer</h2><p>A local GGUF model can compose a response from the retrieved passages. The app checks that each citation ID refers to an available excerpt and can withhold a generated reply when support is weak. Excerpts-only mode searches the same index without loading a language model.</p></section>
+<section><h2>What I verified</h2><p>Fixture tests cover low-similarity matches, missing or incorrect citation IDs and excerpts-only mode. Readers still need to check that the cited passage supports the answer. This independent prototype is for policy lookup.</p></section>
+      </div>
+      
+      <nav class="next-project" aria-label="Next project">
+        <a href="../../projects/hr-workforce-attrition/index.html">
+          <span class="label">Next project</span>
+          <strong>HR Workforce and Attrition Dashboard</strong>
+          <span class="next-arrow" aria-hidden="true">→</span>
+        </a>
+      </nav>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div><strong>Shiro</strong><p>Ksheeraja K S · Adelaide, South Australia</p></div>
+      <div class="footer-links">
+        <a class="" href="https://www.linkedin.com/in/ksheerajashrinivas/">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a class="" href="https://github.com/kshero18">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

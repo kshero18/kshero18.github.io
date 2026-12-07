@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5ee">
+  <meta name="description" content="A data profiling review that found encoded unknowns in a 25,000-record dataset with zero literal nulls.">
+  <meta property="og:title" content="Hospital Readmissions Data Quality | Shiro">
+  <meta property="og:description" content="A data profiling review that found encoded unknowns in a 25,000-record dataset with zero literal nulls.">
+  <meta property="og:type" content="website">
+  <title>Hospital Readmissions Data Quality | Shiro</title>
+  <link rel="icon" href="../../assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="../../assets/site.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="../../index.html" aria-label="Shiro — portfolio home">
+        <span class="monogram" aria-hidden="true">SK</span>
+        <span>Shiro<span class="brand-subtitle">Portfolio</span></span>
+      </a>
+      <nav aria-label="Main">
+        <a href="../../index.html#projects">Projects</a>
+        <a href="../../index.html#about">About</a>
+        <a class="nav-github" href="https://github.com/kshero18">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+    <article class="shell detail">
+      <a class="back-link" href="../../index.html#projects"><span aria-hidden="true">←</span> All projects</a>
+      <header class="detail-header">
+        <p class="label">Data quality dashboard</p>
+        <h1>Hospital Readmissions Data Quality</h1>
+        <p class="detail-summary">A data profiling review that found encoded unknowns in a 25,000-record dataset with zero literal nulls.</p>
+        <ul class="skills" aria-label="Skills used"><li>Python</li><li>pandas</li><li>Data profiling</li><li>Power BI</li></ul>
+        <div class="detail-links" aria-label="Project resources"><a class="button" href="https://github.com/kshero18/Healthcare-Governance/tree/aee2b327b12c6645e2b79a733786aa565eb8479c">Reviewed dashboard and rule results <span aria-hidden="true">↗</span></a>
+<a class="secondary-button" href="https://github.com/kshero18/Healthcare-Governance/blob/aee2b327b12c6645e2b79a733786aa565eb8479c/Healthcare%20Governance.pdf">Initial Power BI PDF <span aria-hidden="true">↗</span></a></div>
+      </header>
+      <div class="visual visual-bars theme-sage"><p>Records marked unknown</p><div class="bar-chart">
+            <div class="bar-row">
+              <span>Medical specialty</span><strong>49.2%</strong>
+              <div class="bar-track" aria-hidden="true"><i style="--fill: 82.0%"></i></div>
+            </div>
+            <div class="bar-row">
+              <span>Payer code</span><strong>40.0%</strong>
+              <div class="bar-track" aria-hidden="true"><i style="--fill: 66.7%"></i></div>
+            </div></div></div>
+      <dl class="metrics"><div class="metric"><dt>Encoded hospital readmission records profiled</dt><dd>25,000</dd></div><div class="metric"><dt>Fields reviewed</dt><dd>65</dd></div></dl>
+      <div class="detail-body"><section><h2>The question</h2><p>I profiled a sample of hospital readmission records to work out which fields needed clarification before reuse in analysis.</p></section>
+<section><h2>What literal nulls missed</h2><p>There were zero pandas-null cells, and some fields still contained explicit unknown markers. Medical specialty was unknown in 12,295 records (49.2%) and payer code in 10,005 (40.0%). Both figures use all 25,000 records as the denominator.</p></section>
+<section><h2>What a flag means</h2><p>The reviewed browser dashboard reports the count and denominator for each rule. It treats encoded unknowns, invalid values and statistical flags separately, so a long stay flagged for review does not count as a confirmed data error.</p></section>
+      </div>
+      
+      <nav class="next-project" aria-label="Next project">
+        <a href="../../projects/call-centre-optimisation/index.html">
+          <span class="label">Next project</span>
+          <strong>Optimising Call Centre Operations</strong>
+          <span class="next-arrow" aria-hidden="true">→</span>
+        </a>
+      </nav>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div><strong>Shiro</strong><p>Ksheeraja K S · Adelaide, South Australia</p></div>
+      <div class="footer-links">
+        <a class="" href="https://www.linkedin.com/in/ksheerajashrinivas/">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a class="" href="https://github.com/kshero18">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

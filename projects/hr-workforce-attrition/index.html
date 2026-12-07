@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5ee">
+  <meta name="description" content="An Excel reporting pack with correctly aggregated attrition measures and the counts behind them.">
+  <meta property="og:title" content="HR Workforce and Attrition Dashboard | Shiro">
+  <meta property="og:description" content="An Excel reporting pack with correctly aggregated attrition measures and the counts behind them.">
+  <meta property="og:type" content="website">
+  <title>HR Workforce and Attrition Dashboard | Shiro</title>
+  <link rel="icon" href="../../assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="../../assets/site.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="../../index.html" aria-label="Shiro — portfolio home">
+        <span class="monogram" aria-hidden="true">SK</span>
+        <span>Shiro<span class="brand-subtitle">Portfolio</span></span>
+      </a>
+      <nav aria-label="Main">
+        <a href="../../index.html#projects">Projects</a>
+        <a href="../../index.html#about">About</a>
+        <a class="nav-github" href="https://github.com/kshero18">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+    <article class="shell detail">
+      <a class="back-link" href="../../index.html#projects"><span aria-hidden="true">←</span> All projects</a>
+      <header class="detail-header">
+        <p class="label">Workforce dashboard</p>
+        <h1>HR Workforce and Attrition Dashboard</h1>
+        <p class="detail-summary">An Excel reporting pack with correctly aggregated attrition measures and the counts behind them.</p>
+        <ul class="skills" aria-label="Skills used"><li>Excel</li><li>Power Query</li><li>KPI design</li><li>SQL Server</li></ul>
+        <div class="detail-links" aria-label="Project resources"><a class="button" href="https://github.com/kshero18/HR_performance/blob/d4167a955addbc421bc746d02839d772904caa1c/HR_Workforce_Snapshot.xlsx">Reviewed Excel dashboard <span aria-hidden="true">↗</span></a>
+<a class="secondary-button" href="https://github.com/kshero18/HR_performance/tree/d4167a955addbc421bc746d02839d772904caa1c">Project files and reporting pack <span aria-hidden="true">↗</span></a></div>
+      </header>
+      <div class="visual visual-bars theme-sand"><p>Records flagged for attrition</p><div class="bar-chart">
+            <div class="bar-row">
+              <span>Sales</span><strong>20.63%</strong>
+              <div class="bar-track" aria-hidden="true"><i style="--fill: 82.5%"></i></div>
+            </div>
+            <div class="bar-row">
+              <span>HR</span><strong>19.05%</strong>
+              <div class="bar-track" aria-hidden="true"><i style="--fill: 76.2%"></i></div>
+            </div>
+            <div class="bar-row">
+              <span>Research &amp; development</span><strong>13.84%</strong>
+              <div class="bar-track" aria-hidden="true"><i style="--fill: 55.4%"></i></div>
+            </div></div></div>
+      <dl class="metrics"><div class="metric"><dt>Overall attrition share across 1,470 sample employee records</dt><dd>16.12%</dd></div><div class="metric"><dt>Records flagged for attrition</dt><dd>237</dd></div></dl>
+      <div class="detail-body"><section><h2>The reporting pack</h2><p>I used the IBM HR Analytics sample to build a workforce reporting project. The original workflow uses SQL Server, Excel and VBA, with a data dictionary, issue log and KPI definitions.</p></section>
+<section><h2>Fixing the headline measure</h2><p>I found that an earlier pivot-table grand total added departmental percentages. The reviewed workbook calculates the overall share from employee counts, with 237 records flagged for attrition out of 1,470. The smallest groups require care when comparing shares, such as the under-one-year tenure group with 16 flags across 44 records.</p></section>
+<section><h2>How to use the workbook</h2><p>The standalone Excel dashboard includes department and tenure charts and the aggregate counts used to build them. It opens without a database connection or macros. The source is a single extract and supports a snapshot comparison.</p></section>
+      </div>
+      
+      <nav class="next-project" aria-label="Next project">
+        <a href="../../projects/adelaide-metro-gtfs/index.html">
+          <span class="label">Next project</span>
+          <strong>Adelaide Metro GTFS Realtime Dashboard</strong>
+          <span class="next-arrow" aria-hidden="true">→</span>
+        </a>
+      </nav>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div><strong>Shiro</strong><p>Ksheeraja K S · Adelaide, South Australia</p></div>
+      <div class="footer-links">
+        <a class="" href="https://www.linkedin.com/in/ksheerajashrinivas/">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a class="" href="https://github.com/kshero18">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

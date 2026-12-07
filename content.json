@@ -1,0 +1,571 @@
+{
+  "profile": {
+    "name": "Shiro",
+    "fullName": "Ksheeraja K S",
+    "location": "Adelaide, South Australia",
+    "github": "https://github.com/kshero18",
+    "linkedin": "https://www.linkedin.com/in/ksheerajashrinivas/",
+    "intro": "I’m Shiro, a data analyst in Adelaide. I build dashboards, investigate data quality issues and test AI prototypes.",
+    "about": "I came to data science through computer science and technical customer support at AWS. I’ve since worked on computer vision at the Australian Institute for Machine Learning and volunteered on the SAcommunity website rebuild.",
+    "education": [
+      [
+        "Master of Data Science",
+        "University of Adelaide",
+        "2025"
+      ],
+      [
+        "Bachelor of Engineering, Computer Science",
+        "RajaRajeswari College of Engineering",
+        "2020"
+      ]
+    ]
+  },
+  "featured": {
+    "project": "graduate-labour-market",
+    "title": "Australian graduate labour market",
+    "visual": {
+      "image": "labour-overview.webp",
+      "alt": "Power BI charts comparing unemployment, participation and employment ratios in South Australia and nationally",
+      "width": 1500,
+      "height": 661
+    }
+  },
+  "projects": [
+    {
+      "slug": "graduate-labour-market",
+      "title": "Australian Graduate Labour Market Analysis",
+      "type": "Labour market dashboard",
+      "categories": [
+        "dashboards"
+      ],
+      "summary": "A three-page Power BI case study on graduate employment, Adelaide occupations and South Australian industry demand.",
+      "skills": [
+        "Power BI",
+        "DAX",
+        "Python",
+        "Data validation"
+      ],
+      "visual": {
+        "kind": "image",
+        "image": "graduate-outcomes.webp",
+        "alt": "Power BI charts for full-time employment by study area and occupation changes across Adelaide",
+        "width": 1500,
+        "height": 662
+      },
+      "metrics": [
+        [
+          "75.4%",
+          "National full-time employment for undergraduates in the 2025 QILT snapshot"
+        ],
+        [
+          "65.3%",
+          "Computing and Information Systems in the same QILT snapshot"
+        ],
+        [
+          "17 of 19",
+          "SA industries with more main jobs between the March 2021 and June 2026 quarters"
+        ]
+      ],
+      "sections": [
+        [
+          "The question",
+          "I framed this case study for a university careers team advising graduates about study areas, occupations and places to work. I combined four datasets from the ABS, QILT and Jobs and Skills Australia. Each source answers a different part of that question."
+        ],
+        [
+          "The dashboard",
+          "I cleaned and joined the data with pandas and built three report pages in Power BI. The pages cover national and South Australian labour market conditions, graduate and occupation outcomes, and employment and vacancies by industry."
+        ],
+        [
+          "What stood out",
+          "National undergraduate full-time employment ranged from 53.0% in Creative Arts to 96.4% in Pharmacy in the 2025 QILT snapshot. South Australia’s July 2026 unemployment rate was 4.07%, compared with 4.46% nationally, while participation was also lower. The source checks document the comparison periods, geographies and units."
+        ]
+      ],
+      "figures": [
+        [
+          "labour-overview.webp",
+          "Power BI labour market overview with South Australian and national trends",
+          "Labour market overview in Power BI"
+        ],
+        [
+          "industry-opportunities.webp",
+          "Power BI charts comparing South Australian jobs and vacancies by industry",
+          "Industry opportunities in Power BI"
+        ]
+      ],
+      "links": [
+        [
+          "Power BI report",
+          "https://github.com/kshero18/australian-labour-market-case-study/blob/ef9317b3cca83ab62afc3cdd4d3edbffcc66d3fe/dashboard.pbix"
+        ],
+        [
+          "Source and measure checks",
+          "https://github.com/kshero18/australian-labour-market-case-study/blob/ef9317b3cca83ab62afc3cdd4d3edbffcc66d3fe/docs/dashboard-measure-checks.md"
+        ],
+        [
+          "Project files",
+          "https://github.com/kshero18/australian-labour-market-case-study/tree/ef9317b3cca83ab62afc3cdd4d3edbffcc66d3fe"
+        ]
+      ]
+    },
+    {
+      "slug": "calhn-complaints",
+      "title": "CALHN Public Complaints Data Quality",
+      "type": "Healthcare reporting",
+      "categories": [
+        "dashboards",
+        "data-quality"
+      ],
+      "summary": "A two-year audit of public complaints and feedback data, with a Power BI report that shows which counts can be compared.",
+      "skills": [
+        "Python",
+        "Power BI",
+        "Source reconciliation"
+      ],
+      "visual": {
+        "kind": "image",
+        "image": "calhn-comparison.webp",
+        "alt": "Audit summary table comparing public complaint counts for CALHN categories with values in both financial years",
+        "width": 1333,
+        "height": 1200
+      },
+      "metrics": [
+        [
+          "9 of 16",
+          "Complaint subcategories with numeric counts in both years"
+        ],
+        [
+          "210",
+          "Difference between published and recalculated 2022–23 feedback totals"
+        ]
+      ],
+      "sections": [
+        [
+          "The audit",
+          "I audited the published counts of complaints and feedback for Central Adelaide Local Health Network. The numeric subcategory counts reconciled to 1,085 complaints in 2022–23 and 1,650 in 2023–24."
+        ],
+        [
+          "What can be compared",
+          "I retained the source’s N/A labels, whose meaning is unspecified, and calculated changes only where counts were reported in both years. Communication quality had the largest absolute rise among comparable subcategories, from 402 to 576 reported complaints."
+        ],
+        [
+          "The reporting decision",
+          "The published 2022–23 feedback total of 3,577 was 210 above the sum of the reported positive and negative feedback figures. I kept the two measures visible in the report so reviewers can see the difference. The available aggregates support comparisons of counts. Complaint rates require an activity denominator."
+        ]
+      ],
+      "links": [
+        [
+          "Results PDF",
+          "https://github.com/kshero18/CALHN_Data_Governance/blob/5adb3e14595de40959000217664324193c8ba4e1/CALHN_Data_Governance.pdf"
+        ],
+        [
+          "Power BI report",
+          "https://github.com/kshero18/CALHN_Data_Governance/blob/5adb3e14595de40959000217664324193c8ba4e1/CALHN_Data_Governance.pbix"
+        ],
+        [
+          "Audit and comparison files",
+          "https://github.com/kshero18/CALHN_Data_Governance/tree/5adb3e14595de40959000217664324193c8ba4e1"
+        ]
+      ]
+    },
+    {
+      "slug": "sa-health-policy-assistant",
+      "title": "SA Health Policy Knowledge Assistant",
+      "type": "Retrieval-augmented generation",
+      "categories": [
+        "applied-ai"
+      ],
+      "summary": "A local search assistant for public privacy and governance policies, with PDF page references and an excerpts-only mode.",
+      "skills": [
+        "Python",
+        "FAISS",
+        "Streamlit",
+        "Local LLMs"
+      ],
+      "visual": {
+        "kind": "flow",
+        "theme": "moss",
+        "label": "Policy retrieval",
+        "steps": [
+          "Public PDF documents",
+          "Passage retrieval",
+          "Cited excerpts"
+        ]
+      },
+      "sections": [
+        [
+          "From PDFs to excerpts",
+          "I built a local retrieval-augmented generation prototype for public SA Health privacy and governance policies. Processing keeps each passage’s source file and page number. SentenceTransformers and FAISS retrieve candidate passages."
+        ],
+        [
+          "Checking the answer",
+          "A local GGUF model can compose a response from the retrieved passages. The app checks that each citation ID refers to an available excerpt and can withhold a generated reply when support is weak. Excerpts-only mode searches the same index without loading a language model."
+        ],
+        [
+          "What I verified",
+          "Fixture tests cover low-similarity matches, missing or incorrect citation IDs and excerpts-only mode. Readers still need to check that the cited passage supports the answer. This independent prototype is for policy lookup."
+        ]
+      ],
+      "links": [
+        [
+          "Project files and local setup",
+          "https://github.com/kshero18/sa-health-policy-knowledge-assistant/tree/1b6750772104ac7779952ab7c06c6984d3fe24a0"
+        ],
+        [
+          "Evaluation questions",
+          "https://github.com/kshero18/sa-health-policy-knowledge-assistant/blob/1b6750772104ac7779952ab7c06c6984d3fe24a0/tests/eval_questions.csv"
+        ]
+      ]
+    },
+    {
+      "slug": "hr-workforce-attrition",
+      "title": "HR Workforce and Attrition Dashboard",
+      "type": "Workforce dashboard",
+      "categories": [
+        "dashboards",
+        "data-quality"
+      ],
+      "summary": "An Excel reporting pack with correctly aggregated attrition measures and the counts behind them.",
+      "skills": [
+        "Excel",
+        "Power Query",
+        "KPI design",
+        "SQL Server"
+      ],
+      "visual": {
+        "kind": "bars",
+        "theme": "sand",
+        "label": "Records flagged for attrition",
+        "scale": 25,
+        "rows": [
+          [
+            "Sales",
+            20.63,
+            "20.63%"
+          ],
+          [
+            "HR",
+            19.05,
+            "19.05%"
+          ],
+          [
+            "Research & development",
+            13.84,
+            "13.84%"
+          ]
+        ]
+      },
+      "metrics": [
+        [
+          "16.12%",
+          "Overall attrition share across 1,470 sample employee records"
+        ],
+        [
+          "237",
+          "Records flagged for attrition"
+        ]
+      ],
+      "sections": [
+        [
+          "The reporting pack",
+          "I used the IBM HR Analytics sample to build a workforce reporting project. The original workflow uses SQL Server, Excel and VBA, with a data dictionary, issue log and KPI definitions."
+        ],
+        [
+          "Fixing the headline measure",
+          "I found that an earlier pivot-table grand total added departmental percentages. The reviewed workbook calculates the overall share from employee counts, with 237 records flagged for attrition out of 1,470. The smallest groups require care when comparing shares, such as the under-one-year tenure group with 16 flags across 44 records."
+        ],
+        [
+          "How to use the workbook",
+          "The standalone Excel dashboard includes department and tenure charts and the aggregate counts used to build them. It opens without a database connection or macros. The source is a single extract and supports a snapshot comparison."
+        ]
+      ],
+      "links": [
+        [
+          "Reviewed Excel dashboard",
+          "https://github.com/kshero18/HR_performance/blob/d4167a955addbc421bc746d02839d772904caa1c/HR_Workforce_Snapshot.xlsx"
+        ],
+        [
+          "Project files and reporting pack",
+          "https://github.com/kshero18/HR_performance/tree/d4167a955addbc421bc746d02839d772904caa1c"
+        ]
+      ]
+    },
+    {
+      "slug": "adelaide-metro-gtfs",
+      "title": "Adelaide Metro GTFS Realtime Dashboard",
+      "type": "Geospatial dashboard",
+      "categories": [
+        "dashboards"
+      ],
+      "summary": "A Flask pipeline and Power BI map for Adelaide Metro vehicle positions, with feed status and a local demo.",
+      "skills": [
+        "Python",
+        "Flask",
+        "GTFS Realtime",
+        "Power BI"
+      ],
+      "visual": {
+        "kind": "image",
+        "image": "metro-map.webp",
+        "alt": "Original Power BI map export with public transport vehicle positions across Adelaide",
+        "width": 1440,
+        "height": 833
+      },
+      "sections": [
+        [
+          "The pipeline",
+          "I joined two GTFS Realtime feeds from Adelaide Metro, one for trip updates and one for vehicle positions. Flask serves the result as JSON, then Power Query prepares the current snapshot for the Power BI map."
+        ],
+        [
+          "Reading the data",
+          "Each row is a stop update, which means a single trip can appear on several rows. A zero delay means the feed reported an on-time update. A blank means there was no delay value in the feed. The map uses rows with coordinates."
+        ],
+        [
+          "Running the demo",
+          "The local API reports the source and last refresh status. The offline demo gives a reproducible starting point for testing Power BI’s connection. The live mode uses the public Adelaide Metro feed."
+        ]
+      ],
+      "links": [
+        [
+          "Power BI template",
+          "https://github.com/kshero18/Real-Time-Public-Transport-Data-Analytics-Dashboard-Adelaide-Metro-/blob/7094bc2a022241014c2d0fa2087412b9fa14ef49/map%20visual.pbit"
+        ],
+        [
+          "Setup and data dictionary",
+          "https://github.com/kshero18/Real-Time-Public-Transport-Data-Analytics-Dashboard-Adelaide-Metro-/tree/7094bc2a022241014c2d0fa2087412b9fa14ef49"
+        ],
+        [
+          "Adelaide Metro developer information",
+          "https://www.adelaidemetro.com.au/developer-info"
+        ]
+      ]
+    },
+    {
+      "slug": "hospital-readmissions-quality",
+      "title": "Hospital Readmissions Data Quality",
+      "type": "Data quality dashboard",
+      "categories": [
+        "dashboards",
+        "data-quality"
+      ],
+      "summary": "A data profiling review that found encoded unknowns in a 25,000-record dataset with zero literal nulls.",
+      "skills": [
+        "Python",
+        "pandas",
+        "Data profiling",
+        "Power BI"
+      ],
+      "visual": {
+        "kind": "bars",
+        "theme": "sage",
+        "label": "Records marked unknown",
+        "scale": 60,
+        "rows": [
+          [
+            "Medical specialty",
+            49.2,
+            "49.2%"
+          ],
+          [
+            "Payer code",
+            40,
+            "40.0%"
+          ]
+        ]
+      },
+      "metrics": [
+        [
+          "25,000",
+          "Encoded hospital readmission records profiled"
+        ],
+        [
+          "65",
+          "Fields reviewed"
+        ]
+      ],
+      "sections": [
+        [
+          "The question",
+          "I profiled a sample of hospital readmission records to work out which fields needed clarification before reuse in analysis."
+        ],
+        [
+          "What literal nulls missed",
+          "There were zero pandas-null cells, and some fields still contained explicit unknown markers. Medical specialty was unknown in 12,295 records (49.2%) and payer code in 10,005 (40.0%). Both figures use all 25,000 records as the denominator."
+        ],
+        [
+          "What a flag means",
+          "The reviewed browser dashboard reports the count and denominator for each rule. It treats encoded unknowns, invalid values and statistical flags separately, so a long stay flagged for review does not count as a confirmed data error."
+        ]
+      ],
+      "links": [
+        [
+          "Reviewed dashboard and rule results",
+          "https://github.com/kshero18/Healthcare-Governance/tree/aee2b327b12c6645e2b79a733786aa565eb8479c"
+        ],
+        [
+          "Initial Power BI PDF",
+          "https://github.com/kshero18/Healthcare-Governance/blob/aee2b327b12c6645e2b79a733786aa565eb8479c/Healthcare%20Governance.pdf"
+        ]
+      ]
+    },
+    {
+      "slug": "call-centre-optimisation",
+      "title": "Optimising Call Centre Operations",
+      "type": "Simulation and reinforcement learning",
+      "categories": [
+        "applied-ai"
+      ],
+      "summary": "A capstone on call routing, customer waits and agent overtime, with an evaluator for comparing runs on shared arrivals.",
+      "skills": [
+        "Python",
+        "SimPy",
+        "Gymnasium",
+        "PPO"
+      ],
+      "visual": {
+        "kind": "flow",
+        "theme": "clay",
+        "label": "Policy evaluation",
+        "steps": [
+          "Shared call arrivals",
+          "Two routing policies",
+          "Waits, coverage, overtime"
+        ]
+      },
+      "sections": [
+        [
+          "The capstone",
+          "I used a Markov decision process and discrete-event simulation to explore first-come, first-served and longest-waiting baselines. I also tested a Proximal Policy Optimisation model in Gymnasium and examined arrival and service assumptions using historical call data."
+        ],
+        [
+          "Fair comparison",
+          "The saved SimPy and PPO experiments used different simulation rules. I added an evaluator that checks call identifiers, arrivals and shift boundaries across two exports. It reports mean and 95th-percentile waits among served calls, as well as coverage and service time after shift end."
+        ],
+        [
+          "Interpreting the results",
+          "Wait time, calls served and overtime belong in the same comparison. A controlled replay needs the same service draws and staffing assumptions in addition to shared arrivals."
+        ]
+      ],
+      "links": [
+        [
+          "Notebooks and evaluator",
+          "https://github.com/kshero18/Research_Project_Code/tree/7ca4197218105586a670b433b06271d97f8aacad"
+        ]
+      ]
+    },
+    {
+      "slug": "lumbar-spine-mri",
+      "title": "Explainable AI for Lumbar Spine MRI",
+      "type": "Computer vision",
+      "categories": [
+        "applied-ai"
+      ],
+      "summary": "An academic MRI classification study with visual explanations and evaluation checks at the study level.",
+      "skills": [
+        "Python",
+        "TensorFlow",
+        "DICOM",
+        "Model evaluation"
+      ],
+      "visual": {
+        "kind": "flow",
+        "theme": "lilac",
+        "label": "Severity evaluation",
+        "steps": [
+          "MRI slices and labels",
+          "CNN experiments",
+          "Study-level holdout checks"
+        ]
+      },
+      "sections": [
+        [
+          "The study",
+          "I explored lumbar spine severity classification using the RSNA 2024 competition dataset. The work combines DICOM preprocessing, label joins and convolutional neural network experiments."
+        ],
+        [
+          "How I checked it",
+          "Visual explanations help inspect the regions that influence predictions. The evaluator flags training-study overlap and duplicate prediction keys, then reports per-severity precision and recall, weighted F1 and a confusion matrix for the supplied holdout."
+        ],
+        [
+          "How to use the findings",
+          "The metrics describe the supplied study sample. Clinical performance would require separate validation."
+        ]
+      ],
+      "links": [
+        [
+          "RSNA competition and public dataset reference",
+          "https://www.kaggle.com/competitions/rsna-2024-lumbar-spine-degenerative-classification"
+        ]
+      ]
+    },
+    {
+      "slug": "fire-detection-prototype",
+      "title": "Fire Detection with Image Processing",
+      "type": "Computer vision prototype",
+      "categories": [
+        "applied-ai"
+      ],
+      "summary": "A Raspberry Pi and OpenCV prototype with a reproducible example of a false positive from a colour-based rule.",
+      "skills": [
+        "Python",
+        "OpenCV",
+        "Raspberry Pi",
+        "HSV"
+      ],
+      "visual": {
+        "kind": "flow",
+        "theme": "ember",
+        "label": "False-positive test",
+        "steps": [
+          "Warm-coloured object",
+          "HSV mask",
+          "Flagged for review"
+        ]
+      },
+      "sections": [
+        [
+          "The prototype",
+          "Our team built the Smart and Green Fire Detection System with Image Processing. It placed second at the college’s 2020 Prototype Exhibition and was nominated for the National Innovation Contest."
+        ],
+        [
+          "What the demo shows",
+          "The prototype masks a warm-colour range in a camera frame and measures how much of the frame falls inside it. An offline demo uses a warm-coloured object to produce a repeatable false positive. That result shows where the rule needs additional evidence and validation."
+        ]
+      ],
+      "links": [
+        [
+          "College prototype exhibition record",
+          "https://www.rrce.org/rrce/wp-content/uploads/2016/12/DVV-3.2.1.pdf#page=14"
+        ]
+      ]
+    },
+    {
+      "slug": "vend-med",
+      "title": "Vend-Med Care for All",
+      "type": "Earlier engineering project",
+      "categories": [],
+      "summary": "An undergraduate team prototype for a medicine vending machine that reads a QR-coded prescription.",
+      "skills": [
+        "C++",
+        "PHP",
+        "IoT prototyping"
+      ],
+      "visual": {
+        "kind": "flow",
+        "theme": "sand",
+        "label": "Prototype workflow",
+        "steps": [
+          "QR-coded prescription",
+          "Product lookup",
+          "Dispensing prototype"
+        ]
+      },
+      "sections": [
+        [
+          "The project",
+          "Our undergraduate team explored a vending-machine interface that read a QR-coded prescription and connected the scanned information to the dispensing prototype. The project combined C++, PHP and a hardware interface."
+        ]
+      ],
+      "links": []
+    }
+  ]
+}

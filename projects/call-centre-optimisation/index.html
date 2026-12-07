@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5ee">
+  <meta name="description" content="A capstone on call routing, customer waits and agent overtime, with an evaluator for comparing runs on shared arrivals.">
+  <meta property="og:title" content="Optimising Call Centre Operations | Shiro">
+  <meta property="og:description" content="A capstone on call routing, customer waits and agent overtime, with an evaluator for comparing runs on shared arrivals.">
+  <meta property="og:type" content="website">
+  <title>Optimising Call Centre Operations | Shiro</title>
+  <link rel="icon" href="../../assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="../../assets/site.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="../../index.html" aria-label="Shiro — portfolio home">
+        <span class="monogram" aria-hidden="true">SK</span>
+        <span>Shiro<span class="brand-subtitle">Portfolio</span></span>
+      </a>
+      <nav aria-label="Main">
+        <a href="../../index.html#projects">Projects</a>
+        <a href="../../index.html#about">About</a>
+        <a class="nav-github" href="https://github.com/kshero18">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    
+    <article class="shell detail">
+      <a class="back-link" href="../../index.html#projects"><span aria-hidden="true">←</span> All projects</a>
+      <header class="detail-header">
+        <p class="label">Simulation and reinforcement learning</p>
+        <h1>Optimising Call Centre Operations</h1>
+        <p class="detail-summary">A capstone on call routing, customer waits and agent overtime, with an evaluator for comparing runs on shared arrivals.</p>
+        <ul class="skills" aria-label="Skills used"><li>Python</li><li>SimPy</li><li>Gymnasium</li><li>PPO</li></ul>
+        <div class="detail-links" aria-label="Project resources"><a class="button" href="https://github.com/kshero18/Research_Project_Code/tree/7ca4197218105586a670b433b06271d97f8aacad">Notebooks and evaluator <span aria-hidden="true">↗</span></a></div>
+      </header>
+      <div class="visual visual-flow theme-clay"><p>Policy evaluation</p><ol class="flow-list"><li>Shared call arrivals</li><li>Two routing policies</li><li>Waits, coverage, overtime</li></ol></div>
+      
+      <div class="detail-body"><section><h2>The capstone</h2><p>I used a Markov decision process and discrete-event simulation to explore first-come, first-served and longest-waiting baselines. I also tested a Proximal Policy Optimisation model in Gymnasium and examined arrival and service assumptions using historical call data.</p></section>
+<section><h2>Fair comparison</h2><p>The saved SimPy and PPO experiments used different simulation rules. I added an evaluator that checks call identifiers, arrivals and shift boundaries across two exports. It reports mean and 95th-percentile waits among served calls, as well as coverage and service time after shift end.</p></section>
+<section><h2>Interpreting the results</h2><p>Wait time, calls served and overtime belong in the same comparison. A controlled replay needs the same service draws and staffing assumptions in addition to shared arrivals.</p></section>
+      </div>
+      
+      <nav class="next-project" aria-label="Next project">
+        <a href="../../projects/lumbar-spine-mri/index.html">
+          <span class="label">Next project</span>
+          <strong>Explainable AI for Lumbar Spine MRI</strong>
+          <span class="next-arrow" aria-hidden="true">→</span>
+        </a>
+      </nav>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div><strong>Shiro</strong><p>Ksheeraja K S · Adelaide, South Australia</p></div>
+      <div class="footer-links">
+        <a class="" href="https://www.linkedin.com/in/ksheerajashrinivas/">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a class="" href="https://github.com/kshero18">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
